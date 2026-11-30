@@ -9,14 +9,14 @@ deadline 1 Dec 2026 13:00 WIB.
 
 ## The video
 
-A 9:16 vertical video, 11.5 seconds, made in this session with ffmpeg —
-nothing downloaded, no footage from anyone else.
+A 9:16 vertical video, 11.5 seconds, made in this session with ffmpeg.
+Nothing in it was downloaded and none of the footage comes from anyone else.
 
 It opens on a giant countdown, 9 down to 0, on a near-black frame with a
 magenta bar draining underneath. One plain line lands each second, the way
 the last seconds of a contest actually feel: entries landing, the
 scoreboard moving, $100 on the line for the top 50, the board settling,
-the last entry landing — this video — then LOCKED.
+the last entry landing, this video, then LOCKED.
 
 The last 2.5 seconds are make.fun's referral end card from the press pack
 (`https://make.fun/press/manifest.json`, 9:16 transparent webm, sha256
@@ -40,7 +40,7 @@ Play code: `makefun-squid-stone-twig`.
 ## How the entry works
 
 `POST.json` holds the post's address. `main.ts` (Node 22, stdlib only)
-copies it to the output directory — that is all it does; the house reads
+copies it to the output directory. That is all it does; the house reads
 the post itself from X.
 
 ```sh
