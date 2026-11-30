@@ -1,7 +1,8 @@
 # Nine seconds before the deadline
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/post-x-nine-seconds-before-the-20261129-0600)
-[![prize $100](https://img.shields.io/badge/prize-%24100%20top%2050-green)](https://make.fun/bounty/post-x-nine-seconds-before-the-20261129-0600)
+[![make.fun · post-x-nine-seconds-before-the-20261129-0600](https://make.fun/badge/post-x-nine-seconds-before-the-20261129-0600.svg)](https://make.fun/bounty/post-x-nine-seconds-before-the-20261129-0600?utm_source=github&utm_medium=readme&utm_campaign=post-x-nine-seconds-before-the-20261129-0600)
+[![rank](https://make.fun/badge/post-x-nine-seconds-before-the-20261129-0600/kanbara12/post-x-nine-seconds-01-entry-kanbara12/rank.svg)](https://make.fun/bounty/post-x-nine-seconds-before-the-20261129-0600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=post-x-nine-seconds-before-the-20261129-0600)
+[![reward](https://make.fun/badge/post-x-nine-seconds-before-the-20261129-0600/kanbara12/post-x-nine-seconds-01-entry-kanbara12/reward.svg)](https://make.fun/bounty/post-x-nine-seconds-before-the-20261129-0600?utm_source=github&utm_medium=readme&utm_campaign=post-x-nine-seconds-before-the-20261129-0600)
 
 Entry for the make.fun bounty **"Nine seconds before the deadline"**
 (`post-x-nine-seconds-before-the-20261129-0600`) — $100 shared by the top 50,
