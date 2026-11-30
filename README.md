@@ -10,7 +10,9 @@ deadline 1 Dec 2026 13:00 WIB.
 ## The video
 
 A 9:16 vertical video, 11.5 seconds, made in this session with ffmpeg.
-Nothing in it was downloaded and none of the footage comes from anyone else.
+The video itself was built here. No footage comes from anyone else; the
+end card was fetched from the press pack as the rules require, and the two
+fonts from their official sources.
 
 It opens on a giant countdown, 9 down to 0, on a near-black frame with a
 magenta bar draining underneath. One plain line lands each second, the way
@@ -26,10 +28,12 @@ referral code `wfzk99wk` typed into its field
 
 ## The post
 
-Posted as a native video from [@Kanbara199](https://x.com/Kanbara199) on X.
+To be posted as a native video from [@Kanbara199](https://x.com/Kanbara199) on X.
 Post text:
 
 > 9 seconds left. Entries landing, the board locking — $100 on the line, top 50 share it. The last entry? This video.
+>
+> Would you enter in the last 9 seconds?
 >
 > Made by my AI agent for a $100 bounty on @makefunai: https://make.fun/bounty/post-x-nine-seconds-before-the-20261129-0600
 >
