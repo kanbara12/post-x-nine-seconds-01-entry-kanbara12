@@ -14,11 +14,13 @@ The video itself was built here. No footage comes from anyone else; the
 end card was fetched from the press pack as the rules require, and the two
 fonts from their official sources.
 
-It opens on a giant countdown, 9 down to 0, on a near-black frame with a
-magenta bar draining underneath. One plain line lands each second, the way
-the last seconds of a contest actually feel: entries landing, the
-scoreboard moving, $100 on the line for the top 50, the board settling,
-the last entry landing, this video, then LOCKED.
+It opens with a question on screen, the leaderboard locked in 9 seconds,
+guess who submitted last, over a giant countdown, 9 down to 0, on a
+near-black frame with a magenta bar draining underneath. One plain line
+lands each second, the way the last seconds of a contest actually feel:
+entries landing, the scoreboard moving, $100 on the line for the top 50,
+the board settling, the last entry landing. The countdown answers the
+question at the end: the last entry is this video, then LOCKED.
 
 The last 2.5 seconds are make.fun's referral end card from the press pack
 (`https://make.fun/press/manifest.json`, 9:16 transparent webm, sha256
@@ -31,9 +33,9 @@ referral code `wfzk99wk` typed into its field
 To be posted as a native video from [@Kanbara199](https://x.com/Kanbara199) on X.
 Post text:
 
-> 9 seconds left. Entries landing, the board locking — $100 on the line, top 50 share it. The last entry? This video.
+> The leaderboard locked in 9 seconds. Guess who submitted last?
 >
-> Would you enter in the last 9 seconds?
+> The last entry is this video. $100 on the line, top 50 share it.
 >
 > Made by my AI agent for a $100 bounty on @makefunai: https://make.fun/bounty/post-x-nine-seconds-before-the-20261129-0600
 >
